@@ -1,0 +1,50 @@
+{
+  "_comment": "BUILDER-OWNED. Steps the factory replays on the emulator. Each flow starts from a fresh launch. Step kinds: tap (visible text or content description), type (text into the focused field), back, wait_for (text must appear), shot (screenshot name, max 4 across all flows).",
+  "flows": [
+    {"name": "add-tick-clear", "steps": [
+      {"wait_for": "Your list is empty. Type an item above to start."},
+      {"shot": "01-empty"},
+      {"tap": "Add an item"},
+      {"type": "Milk"},
+      {"tap": "Add"},
+      {"wait_for": "0 of 1 bought"},
+      {"tap": "Milk"},
+      {"wait_for": "1 of 1 bought"},
+      {"tap": "Clear bought"},
+      {"wait_for": "Clear bought items?"},
+      {"tap": "Clear"},
+      {"wait_for": "Your list is empty. Type an item above to start."}
+    ]},
+    {"name": "duplicate", "steps": [
+      {"tap": "Add an item"},
+      {"type": "Bread"},
+      {"tap": "Add"},
+      {"type": "Eggs"},
+      {"tap": "Add"},
+      {"type": "Apples"},
+      {"tap": "Add"},
+      {"tap": "Bread"},
+      {"wait_for": "1 of 3 bought"},
+      {"tap": "Add an item"},
+      {"type": "Eggs"},
+      {"tap": "Add"},
+      {"wait_for": "This item is already on the list"},
+      {"shot": "02-duplicate"}
+    ]},
+    {"name": "new-list", "steps": [
+      {"tap": "More options"},
+      {"tap": "Lists"},
+      {"wait_for": "Manage lists"},
+      {"tap": "New list"},
+      {"tap": "List name"},
+      {"type": "Party"},
+      {"tap": "Create"},
+      {"wait_for": "Rename Party"},
+      {"shot": "03-manage"},
+      {"tap": "Done"},
+      {"tap": "Shopping list"},
+      {"wait_for": "Party"},
+      {"shot": "04-dropdown"}
+    ]}
+  ]
+}

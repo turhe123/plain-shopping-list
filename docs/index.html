@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain Shopping List: free, ad-free Android app</title>
+<meta name="description" content="Type items, tick them off in the store, and clear what you bought, with no account and no ads. Free, open source, no ads, no trackers, no internet permission.">
+<meta property="og:title" content="Plain Shopping List">
+<meta property="og:description" content="Type items, tick them off in the store, and clear what you bought, with no account and no ads.">
+<meta property="og:image" content="https://turhe123.github.io/plain-shopping-list/screenshots/01-empty.png">
+<link rel="canonical" href="https://turhe123.github.io/plain-shopping-list/">
+<style>
+:root{--bg:#f7f8f6;--fg:#17201c;--muted:#5b6661;--card:#fff;--line:#dfe4e0;--accent:#1f6f5c;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#101513;--fg:#e9efec;--muted:#9aa7a1;--card:#18201d;--line:#2a3430;--accent:#6fd0b6;--on:#06231b}}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:980px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:1.3rem;margin:44px 0 12px}
+.lead{font-size:1.2rem;color:var(--muted);max-width:40ch;margin:0 0 24px}
+.hero{display:grid;gap:36px;grid-template-columns:1fr;align-items:center}
+@media (min-width:760px){.hero{grid-template-columns:1.1fr .9fr}}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
+.btn{display:inline-block;padding:13px 20px;border-radius:12px;text-decoration:none;font-weight:600;border:1.5px solid var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--on)}
+.btn:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.facts{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.facts li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:.9rem;color:var(--muted)}
+.phone{justify-self:center;width:min(280px,70vw);border-radius:28px;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.18)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.shots img{width:100%;border-radius:18px;border:1px solid var(--line)}
+ul.feat{padding-left:1.2em;max-width:65ch}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;max-width:70ch;color:var(--muted)}
+a{color:var(--accent)}footer{margin-top:56px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:18px}
+ol{max-width:65ch}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<div>
+<h1>Plain Shopping List</h1>
+<p class="lead">Type items, tick them off in the store, and clear what you bought, with no account and no ads.</p>
+<div class="btns">
+<a class="btn primary" href="https://github.com/turhe123/plain-shopping-list/releases/latest/download/plain-shopping-list.apk">Download APK</a>
+<a class="btn" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-shopping-list">Add to Obtainium</a>
+<a class="btn" href="https://github.com/turhe123/plain-shopping-list">Source on GitHub</a>
+</div>
+<ul class="facts"><li>Free</li><li>Open source (MIT)</li><li>No ads</li><li>No trackers</li><li>No internet permission</li><li>Android 8+</li></ul>
+</div>
+<picture><source srcset="screenshots/01-empty-dark.png" media="(prefers-color-scheme:dark)"><img class="phone" src="screenshots/01-empty.png" alt="Plain Shopping List main screen"></picture>
+</section>
+
+<h2>What it does</h2>
+<ul class="feat">
+<li>Add items by typing them and pressing Add or the keyboard Done key. Items up to 80 characters are accepted.</li>
+<li>Duplicates are caught: an item already on the list (ignoring capital letters) is not added twice, and the app says so.</li>
+<li>Tick an item to mark it bought. Bought items are struck through and move below the items still to get.</li>
+<li>Clear all bought items at once, after a confirmation prompt. The &quot;Clear bought&quot; button stays off until something is bought.</li>
+<li>Remove a single item with its close button, or swipe it away.</li>
+<li>Keep up to 3 lists, for example one per shop. Switch between them from the list name at the top, and rename or delete them on the Manage screen. The last list cannot be deleted, and a list with items asks before it is deleted.</li>
+<li>Follows the system light or dark theme, and uses your wallpaper colours on Android 12 and newer.</li>
+</ul>
+
+<h2>Screenshots</h2>
+<div class="shots">
+<img src="screenshots/01-empty.png" alt="Plain Shopping List screenshot 1" loading="lazy">
+<img src="screenshots/02-duplicate.png" alt="Plain Shopping List screenshot 2" loading="lazy">
+<img src="screenshots/03-manage.png" alt="Plain Shopping List screenshot 3" loading="lazy">
+<img src="screenshots/04-dropdown.png" alt="Plain Shopping List screenshot 4" loading="lazy">
+<img src="screenshots/01-empty-dark.png" alt="Plain Shopping List screenshot 5" loading="lazy">
+<img src="screenshots/02-duplicate-dark.png" alt="Plain Shopping List screenshot 6" loading="lazy">
+<img src="screenshots/03-manage-dark.png" alt="Plain Shopping List screenshot 7" loading="lazy">
+<img src="screenshots/04-dropdown-dark.png" alt="Plain Shopping List screenshot 8" loading="lazy">
+</div>
+
+<h2>How to install</h2>
+<ol>
+<li>Tap <a href="https://github.com/turhe123/plain-shopping-list/releases/latest/download/plain-shopping-list.apk">Download APK</a> on your Android phone.</li>
+<li>Open the downloaded file. The first time, Android asks you to allow installs from your browser: allow it.</li>
+<li>Tap Install. For automatic updates, add this app to <a href="https://obtainium.imranr.dev/">Obtainium</a> with the button above.</li>
+</ol>
+
+<h2>Privacy</h2>
+<p class="note">Plain Shopping List does not request the internet permission, so nothing you enter can leave your phone. No account, no analytics, no ads. It requests no permissions at all.</p>
+
+<h2>Built with AI</h2>
+<p class="note">Written by Claude Code inside an automated pipeline, as a clean-room implementation. Before release it passed unit tests, Android Lint and scripted tap, rotation and random-tap tests on Android 8 and Android 16 emulators. It has had less human review than hand-written software: <a href="https://github.com/turhe123/android-apps/issues/new?template=bug.yml">report a problem</a>.</p>
+
+<footer>A free alternative to Bring! Shopping List and Out of Milk. More free apps: <a href="https://turhe123.github.io/android-apps/">Android</a> · <a href="https://turhe123.github.io/mac-apps/">Mac</a> · <a href="https://turhe123.github.io/web-tools/">Web</a> · <a href="https://ko-fi.com/leodavidai">Support on Ko-fi</a> · MIT © Or Davidai Bachar</footer>
+</main>
+</body>
+</html>

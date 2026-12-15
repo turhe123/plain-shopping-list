@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Plain Shopping List</string>
+    <string name="app_tagline">Type items, tick them off in the store, and clear what you bought, with no account and no ads.</string>
+    <string name="donation_url">https://ko-fi.com/leodavidai</string>
+    <string name="source_url">https://github.com/turhe123/plain-shopping-list</string>
+</resources>
